@@ -1,0 +1,84 @@
+# =====================================
+# Build output (all configurations)
+# =====================================
+**/Debug/
+**/Release/
+**/x64/
+**/x86/
+build/
+out/
+
+# =====================================
+# Visual Studio files
+# =====================================
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# =====================================
+# Object & intermediate files
+# =====================================
+*.obj
+*.o
+*.lo
+*.la
+*.al
+*.ilk
+*.pch
+*.idb
+*.iobj
+*.ipdb
+*.tlog
+*.lastbuildstate
+*.FileListAbsolute.txt
+
+# =====================================
+# Binaries & libraries
+# =====================================
+*.dll
+*.dll.recipe
+*.lib
+*.exp
+*.exe
+*.out
+*.app
+
+# =====================================
+# Debug / profiler / temp files
+# =====================================
+*.pdb
+*.pgc
+*.pgd
+*.rsp
+*.tmp
+*.log
+
+# =====================================
+# CMake (if used)
+# =====================================
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# =====================================
+# NuGet
+# =====================================
+packages/
+*.nupkg
+*.snupkg
+
+# =====================================
+# OS-specific files
+# =====================================
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+# Linux
+*~
